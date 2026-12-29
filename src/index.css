@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;700&display=swap');
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #fafcfc; color: #2d3b3e; font: 1.05rem/1.6 'Source Sans 3', sans-serif; }
