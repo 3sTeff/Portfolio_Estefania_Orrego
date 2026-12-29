@@ -9,7 +9,7 @@ function App() {
         <h1>Estefania Orrego</h1>
         <p>Estudiante de informática</p>
         <a className="boton" href="mailto:estefaniaorrego22@gmail.com">Escribime</a>
-        <p>estefaniaorrego22@gmailcom</p>
+        
         <p>
           <a className="red" href="https://github.com/3sTeff" target="_blank">GitHub</a>
         </p>
