@@ -6,3 +6,4 @@ Mi portfolio personal, hecho con React y Vite.
 
     npm install
     npm run dev
+    
